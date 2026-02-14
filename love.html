@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Jui ❤️</title>
+
+<style>
+:root {
+    --border-radius: 10px;
+}
+
+body {
+    background: #000000;
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+    overflow: hidden;
+}
+
+/* Centered Puzzle Grid */
+#puz {
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px dashed lightgray;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+
+    /* Image centered inside grid */
+    background-image: url("image.jpg");
+    background-size: cover;          /* fills perfectly */
+    background-position: center;     /* keeps it centered */
+    background-repeat: no-repeat;
+}
+
+/* Optional subtle glow */
+#puz::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 25px rgba(255, 150, 192, 0.4);
+    border-radius: var(--border-radius);
+}
+
+/* Romantic Text */
+.romantic-text {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    text-align: center;
+    color: #ff96c0;
+    opacity: 0;
+    animation: fadeIn 3s ease forwards;
+}
+
+.romantic-text h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.romantic-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Love Counter */
+#clicks {
+    font-size: 12px;
+    font-family: monospace;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div id="puz"></div>
+
+<div class="romantic-text">
+    <h1>For My Jui ❤️</h1>
+    <p>
+
+        You’re not just a person in my life —<br>
+        you’re a comfort, a smile, a safe place.<br>
+        And I’ll always value you as my friend. 💛
+    
+    </p>
+</div>
+
+<div id="clicks">Love Count: ∞</div>
+
+</body>
+</html>
